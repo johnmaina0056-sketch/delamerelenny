@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 <title>Delamere Farm </title>
 <style>
     * {
@@ -281,6 +282,55 @@ body {
 .description {
     margin-top: 15px;
 }
+/* WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 9999;
+    transition: 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background: #1ebe5d;
+}
+
+/* Call Button */
+.call-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 58px;
+    height: 58px;
+    background: #0d6efd;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 9999;
+    transition: 0.3s ease;
+}
+
+.call-float:hover {
+    transform: scale(1.1);
+    background: #0b5ed7;
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18134718337"></script>
@@ -294,10 +344,20 @@ body {
 </head>
 <body>
 
+  <!-- Floating WhatsApp Button -->
+<a href="https://wa.me/254769654159" class="whatsapp-float" target="_blank">
+    <i class='bx bxl-whatsapp'></i>
+</a>
+
+
+<!-- Floating Call -->
+<a href="tel:+254769654159" class="call-float">
+    <i class='bx bx-phone-call'></i>
+</a>
 <!-- NAVBAR -->
 <div class="navbar">
     <div class="logo" style="font-size: medium;">🌿 Delamere Farm </div>
-    <div class="contact-btn" style="margin-right: 80px;"><a style="text-decoration: none;" href="tel:+254752195739" class="contact-btn">☎ Call  </a></div>
+    <div class="contact-btn" style="margin-right: 60px;"><a style="text-decoration: none;" href="tel:+254769654159" class="contact-btn">☎ Call  </a></div>
 </div>
 
 <!-- HERO -->
@@ -306,8 +366,10 @@ body {
         <br>
         <br>
         <small>Delamere Farm NAIVASHA, KENYA</small>
-        <h1>Quality Dairy Cows & Goats at Affordable Prices</h1>
-        <p>
+        <p style="color: white; font-weight: bold; font-size: 30px;">
+    Quality Dairy Cows & Goats at Affordable Prices
+</p>
+<p>
             Pedigree calves, in-calf heifers, Ayrshire, Girolando, and Saanen dairy goats — 
             delivered countrywide within 24 hours.
         </p>
@@ -320,12 +382,21 @@ body {
         </div>
     </div>
 </div>
-
 <!-- INFO BAR -->
-<div class="info-bar">
-    <div>🚚 Countrywide Delivery in 24hrs</div>
-    <div>✔ Fully Vaccinated Livestock</div>
-    <div>💬 WhatsApp Support Available</div>
+<div class="info-bar" style="display: block; text-align: center;">
+
+    <div style="display: block; margin-bottom: 10px;">
+        🚚 Countrywide Delivery in 24hrs
+    </div>
+
+    <div style="display: block; margin-bottom: 10px;">
+        ✔ Fully Vaccinated Livestock
+    </div>
+
+    <div style="display: block;">
+        💬 WhatsApp Support Available
+    </div>
+
 </div>
 
 <!-- NEXT SECTION -->
@@ -344,12 +415,12 @@ body {
             <img src="holstein2.jfif">
             <p>Hostein bulls</p>
         </div>
-
+<!-- 
     <div class="galler">
             <img src="jersey1.jfif">
             <img src="jersey2.jfif">
             <p>Jersey</p>
-        </div>
+        </div> -->
                    <div class="galler">
             <img src="aryshire1.jfif">
             <img src="aryshire2.jfif">
@@ -1241,7 +1312,8 @@ h1 {
 </style>
 </head>
 
-<body><div style="width:100%; height:400px; border-radius:15px; overflow:hidden;">
+<body>
+  <div style="width:100%; height:400px; border-radius:15px; overflow:hidden;">
     <h2>Find Us</h2>
     <iframe 
         src="https://www.google.com/maps?q=Kenya+Agricultural+and+Livestock+Research+Organization+Nakuru&output=embed"
